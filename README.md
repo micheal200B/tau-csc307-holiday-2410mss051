@@ -1,6 +1,7 @@
 # TAU CSC307 Holiday Assignment
 Name: Oladoye Oluwajuwon Micheal 
 Matric No: 24/10MSS051
+department: software engineering
 Flutter version: 3.50.1
 
 ## App 1
